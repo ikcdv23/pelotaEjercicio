@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MainActivity">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Hello World!"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <com.example.ejerciciopelota.PelotaView
+        android:id="@+id/pelotaView"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintBottom_toTopOf="@id/btnArriba"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+        app:layout_constraintEnd_toEndOf="parent" />
+
+    <Button
+        android:id="@+id/btnArriba"
+        android:layout_width="48dp"
+        android:layout_height="48dp"
+        android:text="↑"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintBottom_toTopOf="@id/btnAbajo" />
+
+    <Button
+        android:id="@+id/btnAbajo"
+        android:layout_width="48dp"
+        android:layout_height="48dp"
+        android:text="↓"
+        android:layout_marginBottom="16dp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent" />
+
+    <Button
+        android:id="@+id/btnIzquierda"
+        android:layout_width="48dp"
+        android:layout_height="48dp"
+        android:text="←"
+        app:layout_constraintEnd_toStartOf="@id/btnAbajo"
+        app:layout_constraintTop_toTopOf="@id/btnAbajo"
+        app:layout_constraintBottom_toBottomOf="@id/btnAbajo" />
+
+    <Button
+        android:id="@+id/btnDerecha"
+        android:layout_width="48dp"
+        android:layout_height="48dp"
+        android:text="→"
+        app:layout_constraintStart_toEndOf="@id/btnAbajo"
+        app:layout_constraintTop_toTopOf="@id/btnAbajo"
+        app:layout_constraintBottom_toBottomOf="@id/btnAbajo" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>
